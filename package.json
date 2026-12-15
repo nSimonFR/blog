@@ -9,7 +9,7 @@
     "@11ty/eleventy-img": "^4.0.2",
     "@11ty/eleventy-plugin-rss": "^1.0.9",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
-    "@babel/core": "^7.25.2",
+    "@babel/core": "^7.29.19",
     "@babel/preset-env": "^7.25.4",
     "@cooklang/cooklang-ts": "^1.0.0",
     "@fullhuman/postcss-purgecss": "^6.0.0",
